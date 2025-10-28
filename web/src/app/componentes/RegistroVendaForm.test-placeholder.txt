@@ -1,0 +1,1 @@
+Tests are not required per instructions. Placeholder file to avoid accidental test execution.
